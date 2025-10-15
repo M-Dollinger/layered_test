@@ -1,2 +1,2 @@
 # layered_test
-Quick proof of conecept for a layered architecture in Rust
+Quick proof of concept for a layered architecture in Rust
